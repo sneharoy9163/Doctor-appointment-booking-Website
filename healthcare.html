@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="healthcare_style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+<body>
+    <nav>
+      <a href="#"><img src="logo.jpeg" alt="" id="logo"></a>
+      <a href="#">Dashboard</a>
+      <a href="details.html">Why Medico</a>
+      <a href="feedback.html">Feedback</a>
+    </nav>
+    <div class="slider">
+        <div class="slide active">
+            <h2>Book Appointments 24/7</h2>
+            <p>Schedule anytime without waiting on hold. It's quick, easy, and always open.</p>
+        </div>
+        <div class="slide">
+            <h2>Instant Confirmations</h2>
+            <p>Get notified the moment your appointment is confirmed—no guessing required.</p>
+        </div>
+        <div class="slide">
+            <h2>Reschedule Anytime</h2>
+            <p>Plans changed? No need to call—just reschedule directly in the app.</p>
+        </div>
+    </div>
+    <div class="information">
+        <div class="pics">
+            <div class="pics-w">
+                <div class="pic" id="p1"><img src="medicine.avif" onclick="open1()"></div>
+                <div class="pic" id="p2"><img src="stethoscope.jpg"></div>
+                <div class="pic" id="p3"><img src="heart.jpg"></div>
+                <div class="pic" id="p4"><img src="research.jpg"></div>
+            </div>
+            <div id="modal" onclick="closeModal()">
+              <span onclick="closeModal()">×</span>
+              <img id="modalImg">
+            </div>
+        </div>
+    </div>
+    </div>
+    <div class="container">
+      <div class="card">
+        <img src="https://cdn.vectorstock.com/i/1000v/13/01/cardiologist-doctor-woman-with-heart-isolated-vector-36321301.jpg" alt="Cardiologist">
+        <div class="content">
+          <div class="doctor-type">Cardiologist</div>
+          <a href="form.html?type=Cardiologist" class="register-button">Register Now</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://i.etsystatic.com/17056835/r/il/3e4b36/2461453779/il_570xN.2461453779_9nic.jpg" alt="Dermatologist">
+        <div class="content">
+          <div class="doctor-type">Dermatologist</div>
+          <a href="form.html?type=Dermatologist" class="register-button">Register Now</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://img.pikbest.com/origin/09/14/09/43XpIkbEsTEGZ.png!w700wp" alt="Neurologist">
+        <div class="content">
+          <div class="doctor-type">Neurologist</div>
+          <a href="form.html?type=Neurologist" class="register-button">Register Now</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://media.istockphoto.com/id/1423372814/vector/traumatology-examines-and-bandages-childs-broken-leg-treatment-in-hospital.jpg?s=612x612&w=0&k=20&c=FZUUcVrwk5uWxqP0XmE0XsGrrfihhrjAC2-vaA9Y7F4=" alt="Orthopedic">
+        <div class="content">
+          <div class="doctor-type">Orthopedic</div>
+          <a href="form.html?type=Orthopedic" class="register-button">Register Now</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://www.shutterstock.com/image-vector/man-doctor-examining-woman-patient-260nw-2363730475.jpg" alt="Psychiatrist">
+        <div class="content">
+          <div class="doctor-type">Psychiatrist</div>
+          <a href="form.html?type=Psychiatrist" class="register-button">Register Now</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://thumbs.dreamstime.com/b/eye-doctor-holding-glasses-front-vision-test-chart-vector-illustration-design-using-ai-tool-optometrist-clipart-359346583.jpg" alt="Ophthalmologist">
+        <div class="content">
+          <div class="doctor-type">Ophthalmologist</div>
+          <a href="form.html?type=Ophthalmologist" class="register-button">Register Now</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://img.freepik.com/free-vector/hand-drawn-dentist-cartoon-illustration_23-2150680339.jpg?semt=ais_hybrid&w=740" alt="Dentist">
+        <div class="content">
+          <div class="doctor-type">Dentist</div>
+          <a href="form.html?type=Dentist" class="register-button">Register Now</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://img.freepik.com/premium-vector/obstetrician-is-holding-newborn-baby_503750-1156.jpg" alt="Gynecologist">
+        <div class="content">
+          <div class="doctor-type">Gynecologist</div>
+          <a href="form.html?type=Gynecologist" class="register-button">Register Now</a>
+        </div>
+      </div>
+    </div>
+
+  <!--footer-->
+  <div id="footer">
+      <div class="contact-section">
+        <div class="contact-left">
+            <p class="small-text">Connect</p>
+            <p class="large-text">Contact us</p>
+            <p class="description">We're here to help you navigate your healthcare journey with ease and confidence.</p>
+        </div>
+        <div class="contact-right">
+            <div class="contact-info">
+                <p class="bold"><i class="fa-solid fa-envelope"></i> Email</p>
+                <p class="info-text">support@medico.com</p>
+            </div>
+            <div class="contact-info">
+                <p class="bold"><i class="fa-solid fa-phone"></i> Phone</p>
+                <p class="info-text">+91 0000000000</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-section">
+        <div class="footer-links">
+            <p class="footer-title">Company</p>
+            <p>About us</p>
+            <p>Our mission</p>
+            <p>Team</p>
+            <p>Careers</p>
+            <p>Services</p>
+        </div>
+
+        <div class="footer-links">
+            <p class="footer-title">Resources</p>
+            <p>Blog</p>
+            <p>FAQ</p>
+            <p>Support</p>
+            <p>Contact</p>
+            <p>Follow us</p>
+        </div>
+
+        <div class="social">
+            <span><i class="fa-brands fa-facebook"></i> Facebook</span>
+            <span><i class="fa-brands fa-instagram"></i> Instagram</span>
+            <span><i class="fa-solid fa-x"></i> X</span>
+            <span><i class="fa-brands fa-linkedin"></i> LinkedIn</span>
+            <span><i class="fa-brands fa-youtube"></i> YouTube</span>
+            <span class="copyright">&copy; 2025 Medico. All rights reserved</span>
+        </div>
+
+    </div>
+
+    <!-- Footer Bottom -->
+    <div class="footer-bottom">
+        <div class="footer-bottom-links">
+            <p>Privacy policy</p>
+            <p>Terms of service</p>
+            <p>Cookies settings</p>
+        </div>
+    </div>
+</div>
+<script src="appointment-work.js"></script>
+</body>
+</html>

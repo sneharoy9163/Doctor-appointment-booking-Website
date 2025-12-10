@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="form_style.css">
+    <title>Registration Form</title>
+</head>
+<body>
+
+<form id="formContainer">
+    
+
+    <!--logo-->
+    <div class="container">
+        <img src="logo.jpeg" alt="">
+        <h2>Registration Form</h2>
+    </div>
+
+    <!-- Name Fields -->
+    <div class="form-field" id="field_1">
+        <label class="required">First Name:</label>
+        <input type="text" required>
+        <label>Middle Name:</label>
+        <input type="text">
+        <label class="required">Last Name:</label>
+        <input type="text" required>
+    </div>
+
+    <!-- Age & Gender -->
+    <div class="form-field" id="field_2">
+        <div>
+            <label class="required">Age:</label>
+            <input type="number" id="ageInput" required>
+        </div>
+        <div>
+            <label class="required">Gender:</label>
+            <select required>
+                <option value="">--Select--</option>
+                <option>Male</option>
+                <option>Female</option>
+                <option>Other</option>
+            </select>
+        </div>
+    </div>
+
+    <!-- Phone Numbers -->
+    <div class="form-field" id="field_3">
+        <div>
+            <label class="required">Phone Number:</label>
+            <input type="text" required>
+        </div>
+        <div>
+            <label class="required">Alternate Phone Number:</label>
+            <input type="text" required>
+        </div>
+    </div>
+
+    <!-- Address -->
+    <div class="form-field" id="field_4">
+        <div>
+            <label class="required">Address:</label>
+            <input type="text" required>
+        </div>
+        <div>
+            <label>Doctor Type:</label>
+            <input type="text" id="doctorTypeField" readonly>
+        </div>
+    </div>
+
+    <!-- Email & Aadhaar -->
+    <div class="form-field" id="field_5">
+        <div>
+            <label class="required">Email:</label>
+            <input type="email" required>
+        </div>
+        <div>
+            <label class="required">Aadhaar No:</label>
+            <input type="text" required>
+        </div>
+    </div>
+
+    <!-- Description (optional) -->
+    <div class="form-field">
+        <label>Description:</label>
+        <textarea></textarea>
+    </div>
+
+    <!-- Guardian Name (shown only if age <= 18) -->
+    <div class="form-field" id="guardianField">
+        <label>Guardian Name:</label>
+        <input type="text">
+    </div>
+
+    <!-- Submit Button -->
+    <button type="button" id="submitBtn">Submit</button>
+</form>
+
+<script src="appointment-work.js"></script>
+</body>
+</html>

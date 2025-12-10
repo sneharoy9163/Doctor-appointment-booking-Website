@@ -1,0 +1,369 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* better box model */
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+nav {
+    background-color: #7e1323;
+    width: 100%;
+    display: flex;          /* flex container */
+    align-items: center;    /* vertical center */
+    height: 50px;           /* fixed height for navbar */
+    padding: 0 20px;        /* horizontal padding */
+}
+
+nav a {
+    color: #f2f2f2;
+    text-decoration: none;
+    padding: 14px 20px;
+    display: flex;
+    align-items: center;
+    height: 100%;           /* full height of nav */
+    cursor: pointer;
+}
+
+nav a:hover {
+    background-color: #c66e6e;
+}
+
+nav img {
+  height: 195%;
+  width: auto;
+  object-fit: contain;
+}
+
+
+.theme-toggle {
+  float: right;
+}
+.detail{
+    color: aliceblue;
+}
+.enroll{
+    color: aliceblue;
+}
+.review{
+    color: aliceblue;
+}
+button{
+    font-size: 20px;
+}
+.theme-toggle {
+  float: right;
+}
+.detail{
+    color: aliceblue;
+}
+.enroll{
+    color: aliceblue;
+}
+.review{
+    color: aliceblue;
+}
+button{
+    font-size: 20px;
+}
+/* Slider Container */
+.slider {
+    position: relative;
+    width: 100%;
+    max-width: 80%;
+    margin: 30px auto;
+    background-color: bisque;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    overflow: hidden;
+}
+
+.slide {
+    display: none;
+    padding: 60px 30px;
+    text-align: center;
+    font-size: 20px;
+    color: #0b0000;
+    min-height: 200px;
+}
+
+.active {
+    display: block;
+}
+
+.slide h2 {
+    font-size: 26px;
+    margin-bottom: 15px;
+    color: #2f1bdd;
+}
+
+@media (max-width: 600px) {
+    .slide h2 {
+    font-size: 20px;
+    }
+}
+
+.information{
+    margin: 2rem;
+}
+
+li{
+    margin-left: 2rem;
+    margin-top: 2rem;
+}
+.pics{
+    height: 15rem;
+    margin-left: 2rem;
+    margin-right: 2rem;
+}
+.pics-w{
+    height: 15rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 3rem;
+    margin-top: 3rem;
+}
+img{
+    height: 10rem;
+    width: 10rem;
+    object-fit: cover;
+    border-radius: 50%;
+}
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.card {
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    width: 10rem;
+    height: 10rem;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.content {
+    padding: 20px;
+}
+
+.doctor-type {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #333;
+}
+.register-button {
+    display: inline-block;
+    background-color: #007BFF;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+.register-button:hover {
+    background-color: #0056b3;
+}
+
+ul{
+    margin-top: 3rem;
+    margin-top: 5rem;
+}
+ul a{
+    display: block;
+}
+.social {
+  height: 4rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem; /* space between items */
+  flex-wrap: wrap; /* optional, wraps to next line if needed */
+}
+
+.social span {
+  display: inline-flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.social span i {
+  margin-right: 0.5rem;
+}
+
+
+/*footer*/
+
+#footer{
+    background-color: #4e6785;
+    color: azure;
+    margin-top: 3rem;
+}
+
+.contact-section {
+    display: flex;
+    padding: 50px;
+    gap: 50px;
+}
+
+.contact-left {
+    flex: 1;
+}
+
+.contact-right {
+    flex: 1;
+}
+
+.small-text {
+    font-size: 16px;
+}
+
+.large-text {
+    font-size: 36px;
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+.description {
+    margin-top: 20px;
+}
+
+.contact-info {
+    margin-top: 30px;
+}
+
+.contact-info .bold {
+    font-weight: 600;
+}
+
+.info-text {
+    margin-left: 20px;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+/* Newsletter + Footer Links */
+.footer-section {
+    display: flex;
+    padding: 50px;
+    gap: 50px;
+}
+.footer-links {
+    flex: 1;
+}
+
+.footer-title {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.footer-links p {
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+/* Social Section */
+.social {
+    flex: 1;
+}
+
+/* Footer Bottom */
+.footer-bottom {
+    padding: 20px 50px;
+    border-top: 1px solid #dddddd78;
+}
+.footer-bottom-links {
+    display: flex;
+    gap: 50px;
+    margin-top: 10px;
+}
+
+/* for details page */
+#first, #second, #third {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 4rem 8%;
+    width: 100%;
+    box-sizing: border-box;
+    transition: background 0.3s;
+    gap: 4rem;
+    border-radius: 0; /* no rounding on full width */
+}
+
+/* Alternate background colors */
+#first {
+    background-color: #ffffff;
+    flex-direction: row; /* image left, text right */
+}
+
+#second {
+    background-color: #f8f9fa;
+    flex-direction: row; /* Changed from row-reverse to row */
+}
+
+#third {
+    background-color: #ffffff;
+    flex-direction: row; /* image left, text right */
+}
+
+#first p, #second p, #third p {
+    font-weight: 600;
+    font-size: 1.5rem;
+    line-height: 1.6;
+    max-width: 45%;
+    color: #1f2937;
+}
+
+/* Image styles unchanged */
+#first img, #second img, #third img {
+    height: 20rem;
+    width: 30rem;
+    border-radius: 2rem;
+    object-fit: cover;
+    box-shadow: 0 20px 35px rgba(0, 0, 0, 0.25);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+#first img:hover, #second img:hover, #third img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 25px 40px rgba(0, 0, 0, 0.35);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    #first, #second, #third {
+        flex-direction: column;
+        padding: 3rem 5%;
+        text-align: center;
+    }
+
+    #first p, #second p, #third p {
+        max-width: 100%;
+        margin-top: 2rem;
+    }
+
+    #first img, #second img, #third img {
+        width: 100%;
+        height: auto;
+    }
+}

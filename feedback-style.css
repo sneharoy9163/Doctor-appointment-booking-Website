@@ -1,0 +1,142 @@
+/* -----------------------------------------
+   Body & Global Styles
+----------------------------------------- */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #f0f4f8;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    margin: 0;
+}
+
+/* -----------------------------------------
+   Rating Form Container
+----------------------------------------- */
+.rating-css {
+    background: #ffffff;
+    width: fit-content;
+    border-radius: 10px;
+    font-family: sans-serif;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+/* -----------------------------------------
+   Header
+----------------------------------------- */
+#head {
+    background-color: #2e4a62;
+    color: #ffffff;
+    font-size: 1.25rem;
+    font-weight: 600;
+    padding: 15px 25px;
+    border-top-right-radius: 10px;
+    border-top-left-radius: 10px;
+    text-align: center;
+}
+
+/* -----------------------------------------
+   Question Section
+----------------------------------------- */
+#question {
+    padding: 40px 50px;
+    font-size: 1rem;
+    color: #2a2a3a;
+    line-height: 1.5;
+}
+
+/* -----------------------------------------
+   Rating Numbers
+----------------------------------------- */
+.numbers {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+/* hide radios */
+.numbers input {
+    display: none;
+}
+
+/* default number style */
+.numbers label {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #c3c9d3;
+    border-radius: 8px;
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+/* hover effect */
+.numbers label:hover {
+    background: #f9d44a;
+    color: #333;
+    transform: scale(1.1);
+}
+
+/* selected effect */
+.numbers input:checked + label {
+    background: #f9d44a;
+    color: #333;
+    transform: scale(1.1);
+}
+
+/* -----------------------------------------
+   Description Section
+----------------------------------------- */
+#description {
+    padding: 20px 50px 40px 50px;
+    font-size: 0.95rem;
+    color: #4a4a4a;
+    line-height: 1.5;
+    text-align: center;
+}
+
+/* -----------------------------------------
+   Links
+----------------------------------------- */
+a {
+    text-decoration: none !important;
+    color: #2e4a62;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+a:hover {
+    color: #f9d44a;
+}
+
+/* -----------------------------------------
+   Buttons
+----------------------------------------- */
+button {
+    background-color: #2e4a62;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 25px;
+    font-size: 16px;
+    font-weight: 600;
+    display: block;
+    margin: 20px auto;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(46, 74, 98, 0.35);
+}
+
+button:hover {
+    background-color: #1f374f;
+    transform: translateY(-2px);
+}
